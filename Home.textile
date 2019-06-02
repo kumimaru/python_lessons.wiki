@@ -1,0 +1,5 @@
+Welcome to the python_lessons wiki!
+
+1. ドットインストールで学んだ内容
+
+# テスト
